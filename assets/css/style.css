@@ -583,6 +583,22 @@ main {
     box-shadow: 0 4px 10px hsla(45, 100%, 72%, 0.1);
 }
 
+.skills-groups { margin-left: 45px; }
+
+.skills-group { margin-bottom: 18px; }
+
+.skills-group-title {
+    margin-bottom: 8px;
+    color: var(--orange-yellow-crayola);
+    font-size: 14px;
+}
+
+.skills-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
 .service-icon-box { margin-bottom: 10px; }
 
 .service-icon-box img { margin: auto; }
@@ -594,7 +610,7 @@ main {
 .service-item-text {
   color: var(--light-gray);
   font-size: var(--fs-6);
-  font-weight: var(--fw-3);
+  font-weight: var(--fw-300);
   line-height: 1.6;
 }
 
@@ -878,6 +894,24 @@ main {
   line-height: 1.6;
 }
 
+.timeline-bullets ul {
+  padding-left: 22px;
+  margin: 0;
+  color: var(--white-1);
+  font-size: 1.05em;
+  line-height: 1.7;
+}
+
+.timeline-bullets li { margin-bottom: 8px; }
+
+.timeline-bullets li:last-child { margin-bottom: 0; }
+
+.cert-link {
+  color: var(--orange-yellow-crayola);
+  font-size: 0.85em;
+  margin-left: 8px;
+}
+
 
 /**
  * skills 
@@ -980,6 +1014,8 @@ main {
 }
 
 .select-item button:hover { --eerie-black-2: hsl(240, 2%, 20%); }
+
+.select-item button[aria-selected="true"] { color: var(--orange-yellow-crayola); }
 
 .project-list {
   display: grid;
@@ -1923,9 +1959,7 @@ textarea.form-input::-webkit-resizer { display: none; }
   .contacts-list { grid-template-columns: 1fr; }
 
   .contact-info :is(.contact-link) {
-    white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    white-space: normal;
   }
 
   .contact-info :is(.contact-link, time, address) {

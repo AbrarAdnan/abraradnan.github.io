@@ -4,20 +4,29 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Portfolio of Abrar Faiaz Adnan - AI/ML Engineer, 4.5+ yrs — RAG, computer vision, ETL/ELT pipelines.">
+  <meta name="description" content="Portfolio of Abrar Faiaz Adnan, a machine learning and data engineer building production RAG applications, computer vision models, and ETL/ELT pipelines on GCP.">
+
+  <link rel="canonical" href="https://abraradnan.github.io/">
 
   <!-- Open Graph metadata for Facebook, LinkedIn, etc. -->
-  <meta property="og:title" content="Abrar Faiaz Adnan">
-  <meta property="og:description" content="Machine Learning Engineer with 4.5+ years of experience in computer vision, NLP, and generative AI.">
-  <meta property="og:image" content="./assets/images/my-avatar.jpg">
-  <meta property="og:url" content="https://abraradnan.github.io">
+  <meta property="og:title" content="Abrar Faiaz Adnan — Machine Learning & Data Engineer">
+  <meta property="og:description" content="Portfolio of Abrar Faiaz Adnan, a machine learning and data engineer building production RAG applications, computer vision models, and ETL/ELT pipelines on GCP.">
+  <meta property="og:image" content="https://abraradnan.github.io/assets/images/my-avatar.jpg">
+  <meta property="og:url" content="https://abraradnan.github.io/">
   <meta property="og:type" content="website">
-  <title>Abrar Faiaz Adnan</title>
+
+  <!-- Twitter card -->
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Abrar Faiaz Adnan — Machine Learning & Data Engineer">
+  <meta name="twitter:description" content="Portfolio of Abrar Faiaz Adnan, a machine learning and data engineer building production RAG applications, computer vision models, and ETL/ELT pipelines on GCP.">
+  <meta name="twitter:image" content="https://abraradnan.github.io/assets/images/my-avatar.jpg">
+
+  <title>Abrar Faiaz Adnan — Machine Learning & Data Engineer</title>
 
   <!--
     - favicon
   -->
-  <!-- <link rel="shortcut icon" href="./assets/images/logo.ico" type="image/x-icon"> -->
+  <link rel="icon" type="image/svg+xml" href="./assets/images/logo.svg">
 
   <!--
     - custom css link
@@ -56,21 +65,18 @@
           <h1 class="name" title="Abrar Faiaz Adnan">Abrar Faiaz Adnan</h1>
 
           <p class="title" style="margin-bottom: 5px;">AI/ML Engineer</p>
-          <a target="_blank" href="resume/Abrar_Faiaz_Adnan_Resume.pdf" class="title" style="background: #fdca66 ;color: black;">DOWNLOAD MY RESUME</a>
-
-
-          <!-- <button style="background-color: yellow; color: black; border: none; padding: 10px 20px; font-size: 16px; cursor: pointer;">Download Resume</button> -->
+          <a target="_blank" rel="noopener noreferrer" href="resume/Abrar_Faiaz_Adnan_Resume.pdf" class="title" style="background: #fdca66 ;color: black;">DOWNLOAD MY RESUME</a>
         </div>
 
-        <button class="info_more-btn" data-sidebar-btn>
+        <button type="button" class="info_more-btn" data-sidebar-btn aria-label="Show contacts" aria-expanded="false" aria-controls="sidebar-info-more">
           <span>Show Contacts</span>
 
-          <ion-icon name="chevron-down"></ion-icon>
+          <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
         </button>
 
       </div>
 
-      <div class="sidebar-info_more">
+      <div class="sidebar-info_more" id="sidebar-info-more">
 
         <div class="separator"></div>
 
@@ -85,7 +91,7 @@
             <div class="contact-info">
               <p class="contact-title">Email</p>
 
-              <a href="mailto:abrar.adnan01@gmail.com" class="contact-link">abrar.adnan01@gmail.com</a>
+              <a href="mailto:abrar.adnan01@gmail.com" class="contact-link">abrar.adnan01@<wbr>gmail.com</a>
             </div>
 
           </li>
@@ -125,26 +131,26 @@
         <ul class="social-list">
 
           <li class="social-item">
-            <a target="_blank" href="https://www.linkedin.com/in/abrar-faiaz/" class="social-link">
-              <ion-icon name="logo-linkedin"></ion-icon>
+            <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/in/abrar-faiaz/" class="social-link" aria-label="LinkedIn profile">
+              <ion-icon name="logo-linkedin" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a target="_blank" href="https://github.com/AbrarAdnan" class="social-link">
-              <ion-icon name="logo-github"></ion-icon>
+            <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan" class="social-link" aria-label="GitHub profile">
+              <ion-icon name="logo-github" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a href="tel:+8801767145838" class="social-link">
-              <ion-icon name="logo-whatsapp"></ion-icon>
+            <a href="tel:+8801767145838" class="social-link" aria-label="Call on WhatsApp">
+              <ion-icon name="logo-whatsapp" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
           <li class="social-item">
-            <a target="_blank" href="https://leetcode.com/u/AbrarAdnan/" class="social-link">
-              <ion-icon name="code-slash-outline"></ion-icon>
+            <a target="_blank" rel="noopener noreferrer" href="https://leetcode.com/u/AbrarAdnan/" class="social-link" aria-label="LeetCode profile">
+              <ion-icon name="code-slash-outline" aria-hidden="true"></ion-icon>
             </a>
           </li>
 
@@ -173,15 +179,15 @@
         <ul class="navbar-list">
 
           <li class="navbar-item">
-            <button class="navbar-link  active" data-nav-link>About</button>
+            <button type="button" class="navbar-link  active" data-nav-link>About</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Resume</button>
+            <button type="button" class="navbar-link" data-nav-link>Resume</button>
           </li>
 
           <li class="navbar-item">
-            <button class="navbar-link" data-nav-link>Portfolio</button>
+            <button type="button" class="navbar-link" data-nav-link>Portfolio</button>
           </li>
 
         </ul>
@@ -227,14 +233,14 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-design.svg" alt="design icon" width="40">
+                <img src="./assets/images/icon-design.svg" alt="" width="40">
               </div>
 
               <div class="service-content-box">
-                <h4 class="h4 service-item-title">Data Engineering & Analysis</h4>
+                <h4 class="h4 service-item-title">Analytics & Visualization</h4>
 
                 <p class="service-item-text">
-                  Designing scalable ETL pipelines, processing large datasets using GCP, BigQuery, and building dynamic Tableau dashboards for actionable insights.
+                  Turning raw datasets into decision-ready dashboards and reports with Pandas, NumPy, and Tableau, backed by statistical analysis and BigQuery queries.
                 </p>
               </div>
 
@@ -243,7 +249,7 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="https://img.icons8.com/carbon-copy/100/FAB005/bot.png" alt="Bot" width="40">
+                <img src="https://img.icons8.com/carbon-copy/100/FAB005/bot.png" alt="" width="40">
               </div>
 
               <div class="service-content-box">
@@ -259,7 +265,7 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/neural_network.svg" alt="Machine Learning icon" width="40">
+                <img src="./assets/images/neural_network.svg" alt="" width="40">
               </div>
 
               <div class="service-content-box">
@@ -275,7 +281,7 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-dev.svg" alt="mobile app icon" width="40">
+                <img src="./assets/images/icon-dev.svg" alt="" width="40">
               </div>
 
               <div class="service-content-box">
@@ -291,7 +297,7 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-photo.svg" alt="camera icon" width="40">
+                <img src="./assets/images/icon-photo.svg" alt="" width="40">
               </div>
 
               <div class="service-content-box">
@@ -307,7 +313,7 @@
             <li class="service-item">
 
               <div class="service-icon-box">
-                <img src="./assets/images/icon-app.svg" alt="camera icon" width="40">
+                <img src="./assets/images/icon-app.svg" alt="" width="40">
               </div>
 
               <div class="service-content-box">
@@ -356,17 +362,17 @@
 
               <h4 class="h4 timeline-item-title">Software Engineer – Research & Development (Data & ML) | Tiger IT Bangladesh Ltd.</h4>
 
-              <span>June 2023 - Present</span>
+              <span>Jun 2023 – Present</span>
 
-              <p class="timeline-text" style="margin:0;">
-                <ul style="padding-left: 22px; margin: 0; color: #ffffff; font-size: 1.05em; line-height: 1.7;">
-                  <li style="margin-bottom: 8px;"><b>ALPR Pipeline:</b> Developed and optimized a two-stage YOLOv8-based ALPR pipeline for license plate detection and character recognition. Audited a training dataset containing over 1 million character annotations, correcting mislabeled samples, removing duplicates, and balancing class distributions through augmentation, improving character detection recall by approximately 30% during internal model evaluation while maintaining a very low false-positive rate.</li>
-                  <li style="margin-bottom: 8px;"><b>Biometric Fingerprint Pipeline:</b> Evaluated deep learning and minutiae-based fingerprint embedding approaches for biometric authentication, benchmarking DeepPrint against traditional feature-based methods to identify the most suitable production architecture.</li>
-                  <li style="margin-bottom: 8px;"><b>Medical Imaging (Hip Dysplasia):</b> Fine-tuned and evaluated a deep learning model for hip dysplasia detection using hospital-provided X-ray datasets, incorporating advanced preprocessing techniques to improve prediction consistency and reduce image artifacts.</li>
-                  <li style="margin-bottom: 8px;"><b>Face Recognition Based Attendance System:</b> Developed a face-recognition attendance system by building an embedding storage pipeline, integrating searchable databases for identity retrieval, and supporting downstream attendance analytics.</li>
-                  <li style="margin-bottom: 8px;"><b>FaceMorphing:</b> Engineered a 3-stage face-morph pipeline (filter → pair → morph) generating bona fide and morphed face image datasets for single-image morphing attack detection (S-MAD) research.</li>
+              <div class="timeline-text timeline-bullets">
+                <ul>
+                  <li><b>ALPR Pipeline:</b> Developed and optimized a two-stage YOLOv8-based ALPR pipeline for license plate detection and character recognition. Audited a training dataset containing over 1 million character annotations, correcting mislabeled samples, removing duplicates, and balancing class distributions through augmentation, improving character detection recall by approximately 30% during internal model evaluation while maintaining a very low false-positive rate.</li>
+                  <li><b>Biometric Fingerprint Pipeline:</b> Evaluated deep learning and minutiae-based fingerprint embedding approaches for biometric authentication, benchmarking DeepPrint against traditional feature-based methods to identify the most suitable production architecture.</li>
+                  <li><b>Medical Imaging (Hip Dysplasia):</b> Fine-tuned and evaluated a deep learning model for hip dysplasia detection using hospital-provided X-ray datasets, incorporating advanced preprocessing techniques to improve prediction consistency and reduce image artifacts.</li>
+                  <li><b>Face Recognition Based Attendance System:</b> Developed a face-recognition attendance system by building an embedding storage pipeline, integrating searchable databases for identity retrieval, and supporting downstream attendance analytics.</li>
+                  <li><b>FaceMorphing:</b> Engineered a 3-stage face-morph pipeline (filter → pair → morph) generating bona fide and morphed face image datasets for single-image morphing attack detection (S-MAD) research.</li>
                 </ul>
-              </p>
+              </div>
 
             </li>
 
@@ -374,16 +380,16 @@
 
               <h4 class="h4 timeline-item-title">Automation Engineer (Rendering Pipeline & Computer Vision) | Endangered Labs</h4>
 
-              <span>Jan 2022 - May 2023</span>
+              <span>Jan 2022 – May 2023</span>
 
-              <p class="timeline-text" style="margin:0;">
-                <ul style="padding-left: 22px; margin: 0; color: #ffffff; font-size: 1.05em; line-height: 1.7;">
-                  <li style="margin-bottom: 8px;"><b>Rendering Automation:</b> Designed an end-to-end ETL and rendering pipeline generating 200 variations for 2,300+ digital assets, eliminating memory bottlenecks to reduce batch rendering time from 3 days to 1 day while tripling throughput.</li>
-                  <li style="margin-bottom: 8px;"><b>Image Optimization Research:</b> Reduced an image collection size from 700MB to 8MB with minimal quality loss, significantly reducing cost for Bitcoin blockchain inscription.</li>
-                  <li style="margin-bottom: 8px;"><b>Global Collaboration:</b> Collaborated with a global (US-based) team to define data extraction and transformation requirements, optimize workflow bottlenecks, and ensure compatibility across the full automated pipeline, aligned with business objectives.</li>
-                  <li style="margin-bottom: 8px;"><b>3D Model Export with Multi-Platform Support:</b> Built automation tooling for exporting and transforming 3D model data across multiple platform formats and performing manual validation, streamlining content production and reducing repetitive manual work across the asset generation pipeline.</li>
+              <div class="timeline-text timeline-bullets">
+                <ul>
+                  <li><b>Rendering Automation:</b> Designed an end-to-end ETL and rendering pipeline generating 200 variations for 2,300+ digital assets, eliminating memory bottlenecks to reduce batch rendering time from 3 days to 1 day while tripling throughput.</li>
+                  <li><b>Image Optimization Research:</b> Reduced an image collection size from 700MB to 8MB with minimal quality loss, significantly reducing cost for Bitcoin blockchain inscription.</li>
+                  <li><b>Global Collaboration:</b> Collaborated with a global (US-based) team to define data extraction and transformation requirements, optimize workflow bottlenecks, and ensure compatibility across the full automated pipeline, aligned with business objectives.</li>
+                  <li><b>3D Model Export with Multi-Platform Support:</b> Built automation tooling for exporting and transforming 3D model data across multiple platform formats and performing manual validation, streamlining content production and reducing repetitive manual work across the asset generation pipeline.</li>
                 </ul>
-              </p>
+              </div>
 
             </li>
 
@@ -391,14 +397,14 @@
 
               <h4 class="h4 timeline-item-title">Intern (E-Nothi Department) | a2i Programme</h4>
 
-              <span>Feb 2020 - Mar 2020</span>
+              <span>Feb 2020 – Mar 2020</span>
 
-              <p class="timeline-text" style="margin:0;">
-                <ul style="padding-left: 22px; margin: 0; color: #ffffff; font-size: 1.05em; line-height: 1.7;">
-                  <li style="margin-bottom: 8px;">Verified and appended data for 1000+ educational institutions in the national education database, ensuring 100% data accuracy.</li>
-                  <li style="margin-bottom: 8px;">Built a summary dashboard across multiple institutional metrics, supporting data-driven reporting for the department.</li>
+              <div class="timeline-text timeline-bullets">
+                <ul>
+                  <li>Verified and appended data for 1000+ educational institutions in the national education database, ensuring 100% data accuracy.</li>
+                  <li>Built a summary dashboard across multiple institutional metrics, supporting data-driven reporting for the department.</li>
                 </ul>
-              </p>
+              </div>
 
             </li>
 
@@ -416,11 +422,11 @@
             <h3 class="h3">Technical Skills</h3>
           </div>
 
-          <div style="margin-left: 45px;">
+          <div class="skills-groups">
 
-            <div style="margin-bottom: 18px;">
-              <h4 class="h4" style="margin-bottom: 8px; color: var(--orange-yellow-crayola); font-size: 14px;">AI & Machine Learning</h4>
-              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <div class="skills-group">
+              <h4 class="h4 skills-group-title">Machine Learning & Computer Vision</h4>
+              <div class="skills-badges">
                 <span class="skill-badge">PyTorch</span>
                 <span class="skill-badge">TensorFlow</span>
                 <span class="skill-badge">OpenCV</span>
@@ -428,9 +434,9 @@
               </div>
             </div>
 
-            <div style="margin-bottom: 18px;">
-              <h4 class="h4" style="margin-bottom: 8px; color: var(--orange-yellow-crayola); font-size: 14px;">Generative AI & LLMs</h4>
-              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <div class="skills-group">
+              <h4 class="h4 skills-group-title">Generative AI & LLMs</h4>
+              <div class="skills-badges">
                 <span class="skill-badge">LangChain</span>
                 <span class="skill-badge">LangGraph</span>
                 <span class="skill-badge">CrewAI</span>
@@ -442,9 +448,9 @@
               </div>
             </div>
 
-            <div style="margin-bottom: 18px;">
-              <h4 class="h4" style="margin-bottom: 8px; color: var(--orange-yellow-crayola); font-size: 14px;">Data Engineering & Pipelines</h4>
-              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <div class="skills-group">
+              <h4 class="h4 skills-group-title">Data Engineering & Pipelines</h4>
+              <div class="skills-badges">
                 <span class="skill-badge">ETL/ELT Design</span>
                 <span class="skill-badge">Data Modeling</span>
                 <span class="skill-badge">Data Warehousing</span>
@@ -454,9 +460,9 @@
               </div>
             </div>
 
-            <div style="margin-bottom: 18px;">
-              <h4 class="h4" style="margin-bottom: 8px; color: var(--orange-yellow-crayola); font-size: 14px;">Development & Automation</h4>
-              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <div class="skills-group">
+              <h4 class="h4 skills-group-title">Development & Automation</h4>
+              <div class="skills-badges">
                 <span class="skill-badge">Python (OOP)</span>
                 <span class="skill-badge">REST APIs</span>
                 <span class="skill-badge">Playwright</span>
@@ -464,9 +470,9 @@
               </div>
             </div>
 
-            <div style="margin-bottom: 18px;">
-              <h4 class="h4" style="margin-bottom: 8px; color: var(--orange-yellow-crayola); font-size: 14px;">Cloud & DevOps</h4>
-              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <div class="skills-group">
+              <h4 class="h4 skills-group-title">Cloud & DevOps</h4>
+              <div class="skills-badges">
                 <span class="skill-badge">GCP (Cloud Data Engineering)</span>
                 <span class="skill-badge">Docker</span>
                 <span class="skill-badge">Linux</span>
@@ -474,9 +480,9 @@
               </div>
             </div>
 
-            <div style="margin-bottom: 18px;">
-              <h4 class="h4" style="margin-bottom: 8px; color: var(--orange-yellow-crayola); font-size: 14px;">Analytics & Visualization</h4>
-              <div style="display: flex; flex-wrap: wrap; gap: 8px;">
+            <div class="skills-group">
+              <h4 class="h4 skills-group-title">Analytics & Visualization</h4>
+              <div class="skills-badges">
                 <span class="skill-badge">Tableau</span>
                 <span class="skill-badge">Pandas</span>
                 <span class="skill-badge">NumPy</span>
@@ -506,7 +512,7 @@
 
               <h4 class="h4 timeline-item-title">IBM Data Engineering Professional Certificate</h4>
 
-              <span>Coursera.org (Jul 2026)</span> <a href="https://www.coursera.org/account/accomplishments/specialization/B2WEMSB67AOB" target="_blank" style="color: var(--orange-yellow-crayola); font-size: 0.85em; margin-left: 8px;">See Certificate</a>
+              <span>Coursera.org (Jul 2026)</span> <a href="https://www.coursera.org/account/accomplishments/specialization/B2WEMSB67AOB" target="_blank" rel="noopener noreferrer" class="cert-link">See Certificate</a>
 
               <p class="timeline-text">
                 Completed 16-course series covering ETL/ELT pipelines, SQL, Data Warehousing, NoSQL, Apache Spark, Airflow, Kafka, and Big Data engineering.
@@ -516,9 +522,9 @@
 
             <li class="timeline-item">
 
-              <h4 class="h4 timeline-item-title">Preparing for Google Cloud Certification: Cloud Data Engr</h4>
+              <h4 class="h4 timeline-item-title">Preparing for Google Cloud Certification: Cloud Data Engineer Professional Certificate</h4>
 
-              <span>Coursera.org (Nov 2025)</span> <a href="https://www.coursera.org/account/accomplishments/professional-cert/0ZPLRKR85AO9" target="_blank" style="color: var(--orange-yellow-crayola); font-size: 0.85em; margin-left: 8px;">See Certificate</a>
+              <span>Coursera.org (Nov 2025)</span> <a href="https://www.coursera.org/account/accomplishments/professional-cert/0ZPLRKR85AO9" target="_blank" rel="noopener noreferrer" class="cert-link">See Certificate</a>
 
               <p class="timeline-text">
                 Identify the purpose and value of the key Big Data and Machine Learning products in Google Cloud.
@@ -530,10 +536,10 @@
 
               <h4 class="h4 timeline-item-title">IBM RAG and Agentic AI: Build Next-Gen AI Systems</h4>
 
-              <span>Coursera.org (Oct 2025)</span> <a href="https://www.coursera.org/account/accomplishments/professional-cert/WCQB5FTIGPHS" target="_blank" style="color: var(--orange-yellow-crayola); font-size: 0.85em; margin-left: 8px;">See Certificate</a>
+              <span>Coursera.org (Oct 2025)</span> <a href="https://www.coursera.org/account/accomplishments/professional-cert/WCQB5FTIGPHS" target="_blank" rel="noopener noreferrer" class="cert-link">See Certificate</a>
 
               <p class="timeline-text">
-                Completed 8 course professional certificate with in depth knowledge about LLM and their advanced uses.<br>
+                Completed an 8-course professional certificate covering LLMs and their advanced applications.<br>
                 <b>Skills:</b> LangChain, LangGraph, RAG, Vector Databases, CrewAI, AG2, BeeAI
               </p>
 
@@ -572,10 +578,10 @@
 
               <h4 class="h4 timeline-item-title">B.Sc. in Information and Communication Engineering | Bangladesh Army University of Engineering & Technology</h4>
 
-              <span>Feb 2017 — Jul 2021</span>
+              <span>Feb 2017 – Jul 2021</span>
 
               <p class="timeline-text">
-                Completed B.Sc in Information & Communication Engineering. CGPA: 3.56
+                Completed B.Sc. in Information & Communication Engineering. CGPA: 3.56
               </p>
 
             </li>
@@ -584,10 +590,10 @@
 
               <h4 class="h4 timeline-item-title">HSC | BAF Shaheen College, Dhaka</h4>
 
-              <span>2014 — 2016</span>
+              <span>2014 – 2016</span>
 
               <p class="timeline-text">
-                Completed my HSC from BAF Shaheen College
+                Completed HSC at BAF Shaheen College, Dhaka.
               </p>
 
             </li>
@@ -610,7 +616,7 @@
 
             <li class="timeline-item">
 
-              <a href="https://journal.bauet.ac.bd/violence-classification-and-detection-using-regional-data-of-bangladesh-an-ai-approach/" target="_blank">
+              <a href="https://journal.bauet.ac.bd/violence-classification-and-detection-using-regional-data-of-bangladesh-an-ai-approach/" target="_blank" rel="noopener noreferrer">
 
               <h4 class="h4 timeline-item-title">Violence Classification and Detection Using Regional Data of Bangladesh: An AI Approach</h4>
             </a>
@@ -693,75 +699,75 @@
           <ul class="filter-list">
 
             <li class="filter-item">
-              <button class="active" data-filter-btn>All</button>
+              <button type="button" class="active" data-filter-btn aria-pressed="true">All</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>LLM</button>
+              <button type="button" data-filter-btn aria-pressed="false">LLM</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Machine Learning</button>
+              <button type="button" data-filter-btn aria-pressed="false">Machine Learning</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Data Analysis</button>
+              <button type="button" data-filter-btn aria-pressed="false">Data Analysis</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Backend Systems</button>
+              <button type="button" data-filter-btn aria-pressed="false">Backend Systems</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Open Source Contributions</button>
+              <button type="button" data-filter-btn aria-pressed="false">Open Source Contributions</button>
             </li>
 
             <li class="filter-item">
-              <button data-filter-btn>Web Scraping</button>
+              <button type="button" data-filter-btn aria-pressed="false">Web Scraping</button>
             </li>
 
           </ul>
 
           <div class="filter-select-box">
 
-            <button class="filter-select" data-select>
+            <button type="button" class="filter-select" data-select aria-haspopup="listbox" aria-expanded="false" aria-controls="filter-select-list" aria-label="Filter projects by category">
 
-              <div class="select-value" data-selecct-value>Select category</div>
+              <span class="select-value" data-select-value>Select category</span>
 
-              <div class="select-icon">
-                <ion-icon name="chevron-down"></ion-icon>
-              </div>
+              <span class="select-icon">
+                <ion-icon name="chevron-down" aria-hidden="true"></ion-icon>
+              </span>
 
             </button>
 
-            <ul class="select-list">
+            <ul class="select-list" id="filter-select-list" role="listbox" aria-label="Project categories">
 
-              <li class="select-item">
-                <button data-select-item>All</button>
+              <li class="select-item" role="none">
+                <button type="button" role="option" aria-selected="false" data-select-item>All</button>
               </li>
 
-              <li class="select-item">
-                <button data-select-item>LLM</button>
+              <li class="select-item" role="none">
+                <button type="button" role="option" aria-selected="false" data-select-item>LLM</button>
               </li>
 
-              <li class="select-item">
-                <button data-select-item>Machine Learning</button>
+              <li class="select-item" role="none">
+                <button type="button" role="option" aria-selected="false" data-select-item>Machine Learning</button>
               </li>
 
-              <li class="select-item">
-                <button data-select-item>Data Analysis</button>
+              <li class="select-item" role="none">
+                <button type="button" role="option" aria-selected="false" data-select-item>Data Analysis</button>
               </li>
 
-              <li class="select-item">
-                <button data-select-item>Backend Systems</button>
+              <li class="select-item" role="none">
+                <button type="button" role="option" aria-selected="false" data-select-item>Backend Systems</button>
               </li>
 
-              <li class="select-item">
-                <button data-select-item>Open Source Contributions</button>
+              <li class="select-item" role="none">
+                <button type="button" role="option" aria-selected="false" data-select-item>Open Source Contributions</button>
               </li>
 
-              <li class="select-item">
-                <button data-select-item>Web Scraping</button>
+              <li class="select-item" role="none">
+                <button type="button" role="option" aria-selected="false" data-select-item>Web Scraping</button>
               </li>
 
             </ul>
@@ -771,14 +777,14 @@
           <ul class="project-list">
 
             <li class="project-item  active" data-filter-item data-category="llm">
-              <a target="_blank" href="https://github.com/AbrarAdnan/Geekbot">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan/Geekbot">
 
                 <figure class="project-img">
                   <!-- <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div> -->
 
-                  <img src="./assets/images/Geekbot.jpg" alt="Geekbot" loading="lazy">
+                  <img src="./assets/images/Geekbot.jpg" alt="Geekbot" loading="lazy" width="600" height="450">
                 </figure>
 
                 <h3 class="project-title">Geekbot</h3>
@@ -789,10 +795,10 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="machine learning">
-              <a target="_blank" href="https://github.com/AbrarAdnan/face_sentry">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan/face_sentry">
 
                 <figure class="project-img">
-                  <img src="./assets/images/project-facesentry.png" alt="Face Sentry" loading="lazy">
+                  <img src="./assets/images/project-facesentry.png" alt="Face Sentry" loading="lazy" width="1200" height="1275">
                 </figure>
 
                 <h3 class="project-title">Face Sentry</h3>
@@ -803,14 +809,14 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="machine learning">
-              <a target="_blank" href="https://www.linkedin.com/posts/abrar-faiaz_project-github-datascience-activity-7069739313961324545-Omhw">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan/speech-analyzer">
 
                 <figure class="project-img">
                   <!-- <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div> -->
 
-                  <img src="./assets/images/project-1.jpg" alt="Speech Analyzer" loading="lazy">
+                  <img src="./assets/images/project-1.jpg" alt="Speech Analyzer" loading="lazy" width="600" height="450">
                 </figure>
 
                 <h3 class="project-title">Speech Analyzer</h3>
@@ -821,14 +827,14 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="machine learning">
-              <a target="_blank" href="https://www.linkedin.com/posts/abrar-faiaz_excited-to-share-my-latest-project-a-multilabel-activity-7058909651567865856-7bZn/">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan/multilabel-game-genre-classifier">
 
                 <figure class="project-img">
                   <!-- <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div> -->
 
-                  <img src="./assets/images/project-2.png" alt="Multilabel game genre classifier" loading="lazy">
+                  <img src="./assets/images/project-2.png" alt="Multilabel game genre classifier" loading="lazy" width="600" height="450">
                 </figure>
 
                 <h3 class="project-title">Multilabel game genre classifier</h3>
@@ -839,14 +845,14 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="machine learning">
-              <a target="_blank" href="https://www.linkedin.com/posts/abrar-faiaz_machinelearning-github-project-activity-7049646829377916928-HFfF/">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan/vehicle-image-recognizer">
 
                 <figure class="project-img">
                   <!-- <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div> -->
 
-                  <img src="./assets/images/project-3.jpg" alt="Vehicle Recognizer" loading="lazy">
+                  <img src="./assets/images/project-3.jpg" alt="Vehicle Recognizer" loading="lazy" width="600" height="450">
                 </figure>
 
                 <h3 class="project-title">Vehicle Recognizer</h3>
@@ -857,14 +863,14 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="data analysis">
-              <a target="_blank" href="https://www.linkedin.com/posts/abrar-faiaz_metacritic-game-data-analysis-activity-7068316239147761664-jlv4/">
+              <a target="_blank" rel="noopener noreferrer" href="https://www.linkedin.com/posts/abrar-faiaz_metacritic-game-data-analysis-activity-7068316239147761664-jlv4/">
 
                 <figure class="project-img">
                   <!-- <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div> -->
 
-                  <img src="./assets/images/project-7.png" alt="Metacritic Game Data Analysis" loading="lazy">
+                  <img src="./assets/images/project-7.png" alt="Metacritic Game Data Analysis" loading="lazy" width="600" height="450">
                 </figure>
 
                 <h3 class="project-title">Metacritic Game Data Analysis</h3>
@@ -875,14 +881,14 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="data analysis">
-              <a target="_blank" href="https://www.linkedin.com/posts/abrar-faiaz_top-universities-from-csrankings-activity-7046476907961331712-lD7k/">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan/Data-Driven-Ranking-of-Top-CS-Universities">
 
                 <figure class="project-img">
                   <!-- <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div> -->
 
-                  <img src="./assets/images/project-5.jpg" alt="Top 10 University Rankings" loading="lazy">
+                  <img src="./assets/images/project-5.jpg" alt="Top 10 University Rankings" loading="lazy" width="600" height="450">
                 </figure>
 
                 <h3 class="project-title">Top 10 University Rankings</h3>
@@ -893,14 +899,14 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="open source contributions">
-              <a target="_blank" href="https://github.com/torrinworx/Blend_My_NFTs">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/torrinworx/Blend_My_NFTs">
 
                 <figure class="project-img">
                   <!-- <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div> -->
 
-                  <img src="./assets/images/project-8.jpg" alt="Blend_My_NFTs" loading="lazy">
+                  <img src="./assets/images/project-8.jpg" alt="Blend_My_NFTs" loading="lazy" width="600" height="450">
                 </figure>
 
                 <h3 class="project-title">Blend_My_NFTs (1k+ GitHub Stars)</h3>
@@ -911,14 +917,14 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="web scraping">
-              <a target="_blank" href="https://github.com/AbrarAdnan/Upwork-Scraper">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan/Upwork-Scraper">
 
                 <figure class="project-img">
                   <!-- <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div> -->
 
-                  <img src="./assets/images/project-6.png" alt="Upwork Scraper" loading="lazy">
+                  <img src="./assets/images/project-6.png" alt="Upwork Scraper" loading="lazy" width="600" height="450">
                 </figure>
 
                 <h3 class="project-title">Upwork Scraper</h3>
@@ -929,14 +935,14 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="web scraping">
-              <a target="_blank" href="https://github.com/AbrarAdnan/company-investigator">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan/company-investigator">
 
                 <figure class="project-img">
                   <!-- <div class="project-item-icon-box">
                     <ion-icon name="eye-outline"></ion-icon>
                   </div> -->
 
-                  <img src="./assets/images/project-4.jpg" alt="Company Investigator" loading="lazy">
+                  <img src="./assets/images/project-4.jpg" alt="Company Investigator" loading="lazy" width="600" height="450">
                 </figure>
 
                 <h3 class="project-title">Company Investigator</h3>
@@ -947,10 +953,10 @@
             </li>
 
             <li class="project-item  active" data-filter-item data-category="backend systems">
-              <a target="_blank" href="https://github.com/AbrarAdnan">
+              <a target="_blank" rel="noopener noreferrer" href="https://github.com/AbrarAdnan/Order_Fulfillment_Backend">
 
                 <figure class="project-img">
-                  <img src="./assets/images/project-distributed.jpg" alt="Distributed Order Fulfillment" loading="lazy">
+                  <img src="./assets/images/project-distributed.jpg" alt="Distributed Order Fulfillment" loading="lazy" width="640" height="640">
                 </figure>
 
                 <h3 class="project-title">Distributed Order Fulfillment Backend</h3>
