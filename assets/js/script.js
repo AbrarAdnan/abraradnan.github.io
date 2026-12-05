@@ -118,6 +118,70 @@ for (let i = 0; i < filterBtn.length; i++) {
 
 
 
+// avatar lightbox variables
+const avatarBtn = document.querySelector("[data-avatar-btn]");
+const avatarLightbox = document.querySelector("[data-avatar-lightbox]");
+const avatarCloseBtns = document.querySelectorAll("[data-avatar-close]");
+
+// avatar lightbox: open on click, close via X, backdrop or Escape
+if (avatarBtn && avatarLightbox) {
+
+  let lastFocused = null;
+
+  const setLightboxOpen = function (open) {
+    avatarLightbox.classList.toggle("active", open);
+    avatarLightbox.setAttribute("aria-hidden", String(!open));
+    avatarBtn.setAttribute("aria-expanded", String(open));
+    document.body.classList.toggle("avatar-lightbox-open", open);
+
+    if (open) {
+      lastFocused = document.activeElement;
+      const closeBtn = avatarLightbox.querySelector(".avatar-lightbox-close");
+      if (closeBtn) closeBtn.focus();
+    } else if (lastFocused && lastFocused.focus) {
+      lastFocused.focus();
+      lastFocused = null;
+    }
+  };
+
+  avatarBtn.addEventListener("click", function () {
+    setLightboxOpen(true);
+  });
+
+  for (let i = 0; i < avatarCloseBtns.length; i++) {
+    avatarCloseBtns[i].addEventListener("click", function () {
+      setLightboxOpen(false);
+    });
+  }
+
+  document.addEventListener("keydown", function (event) {
+    if (event.key === "Escape" && avatarLightbox.classList.contains("active")) {
+      setLightboxOpen(false);
+    }
+  });
+
+  // keep focus inside the dialog while it is open
+  avatarLightbox.addEventListener("keydown", function (event) {
+    if (event.key !== "Tab") return;
+
+    const focusable = avatarLightbox.querySelectorAll("button, [href], img[tabindex]");
+    if (focusable.length === 0) return;
+
+    const first = focusable[0];
+    const last = focusable[focusable.length - 1];
+
+    if (event.shiftKey && document.activeElement === first) {
+      event.preventDefault();
+      last.focus();
+    } else if (!event.shiftKey && document.activeElement === last) {
+      event.preventDefault();
+      first.focus();
+    }
+  });
+}
+
+
+
 // page navigation variables
 const navigationLinks = document.querySelectorAll("[data-nav-link]");
 const pages = document.querySelectorAll("[data-page]");

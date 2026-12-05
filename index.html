@@ -11,7 +11,7 @@
   <!-- Open Graph metadata for Facebook, LinkedIn, etc. -->
   <meta property="og:title" content="Abrar Faiaz Adnan — Machine Learning & Data Engineer">
   <meta property="og:description" content="Portfolio of Abrar Faiaz Adnan, a machine learning and data engineer building production RAG applications, computer vision models, and ETL/ELT pipelines on GCP.">
-  <meta property="og:image" content="https://abraradnan.github.io/assets/images/my-avatar.jpg">
+  <meta property="og:image" content="https://abraradnan.github.io/assets/images/my-avatar.png">
   <meta property="og:url" content="https://abraradnan.github.io/">
   <meta property="og:type" content="website">
 
@@ -19,7 +19,7 @@
   <meta name="twitter:card" content="summary">
   <meta name="twitter:title" content="Abrar Faiaz Adnan — Machine Learning & Data Engineer">
   <meta name="twitter:description" content="Portfolio of Abrar Faiaz Adnan, a machine learning and data engineer building production RAG applications, computer vision models, and ETL/ELT pipelines on GCP.">
-  <meta name="twitter:image" content="https://abraradnan.github.io/assets/images/my-avatar.jpg">
+  <meta name="twitter:image" content="https://abraradnan.github.io/assets/images/my-avatar.png">
 
   <title>Abrar Faiaz Adnan — Machine Learning & Data Engineer</title>
 
@@ -58,7 +58,9 @@
       <div class="sidebar-info">
 
         <figure class="avatar-box">
-          <img src="./assets/images/my-avatar.jpg" alt="Abrar Faiaz Adnan" width="80" style="border-radius: 10px;" >
+          <button type="button" class="avatar-btn" data-avatar-btn aria-label="Enlarge profile photo" aria-haspopup="dialog" aria-controls="avatar-lightbox" aria-expanded="false">
+            <img src="./assets/images/my-avatar.png" alt="Abrar Faiaz Adnan" width="80" style="border-radius: 10px;" >
+          </button>
         </figure>
 
         <div class="info-content">
@@ -993,6 +995,30 @@
 
   </main>
 
+
+
+
+
+
+  <!--
+    - avatar lightbox
+  -->
+
+  <div class="avatar-lightbox" id="avatar-lightbox" data-avatar-lightbox role="dialog" aria-modal="true" aria-label="Profile photo" aria-hidden="true">
+
+    <div class="avatar-lightbox-backdrop" data-avatar-close></div>
+
+    <figure class="avatar-lightbox-inner">
+
+      <button type="button" class="avatar-lightbox-close" data-avatar-close aria-label="Close profile photo">
+        <ion-icon name="close-outline" aria-hidden="true"></ion-icon>
+      </button>
+
+      <img src="./assets/images/my-avatar.png" alt="Abrar Faiaz Adnan, enlarged profile photo" class="avatar-lightbox-img">
+
+    </figure>
+
+  </div>
 
 
 
